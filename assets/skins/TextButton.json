@@ -1,0 +1,48 @@
+{
+com.badlogic.gdx.graphics.g2d.BitmapFont: {
+	lexend: {
+		file: lexend.fnt
+		scaledSize: 40
+		markupEnabled: false
+		flip: false
+	}
+}
+com.badlogic.gdx.graphics.Color: {
+	RGBA_111_0_0_255: {
+		r: 0.8666667
+		g: 0.64705884
+		b: 0
+		a: 1
+	}
+	RGBA_255_101_101_255: {
+		r: 0.9372549
+		g: 0.77254903
+		b: 0
+		a: 1
+	}
+	RGBA_255_204_204_255: {
+		r: 1
+		g: 0.8156863
+		b: 0
+		a: 1
+	}
+}
+com.badlogic.gdx.scenes.scene2d.ui.Label$LabelStyle: {
+	default: {
+		font: lexend
+	}
+}
+com.badlogic.gdx.scenes.scene2d.ui.TextButton$TextButtonStyle: {
+	default: {
+		font: lexend
+		fontColor: RGBA_111_0_0_255
+		downFontColor: RGBA_255_101_101_255
+		overFontColor: RGBA_255_204_204_255
+	}
+}
+com.badlogic.gdx.scenes.scene2d.ui.TextTooltip$TextTooltipStyle: {
+	default: {
+		label: default
+	}
+}
+}
